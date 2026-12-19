@@ -1,0 +1,9 @@
+{
+  "name": "ocean-fishing-game-v1",
+  "version": "1.0.0",
+  "private": true,
+  "description": "多人共用海域撈魚競賽遊戲第一版原型",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
